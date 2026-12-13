@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emberfall Standard — a turn-based tactics game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #141a24;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    #game {
+      display: block;
+      width: 1280px;
+      height: 480px;
+    }
+    #status {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="480" aria-label="Emberfall Standard tactics game"></canvas>
+  <div id="status"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
